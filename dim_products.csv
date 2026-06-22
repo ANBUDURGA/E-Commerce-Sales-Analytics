@@ -1,0 +1,61 @@
+product_id,product_name,category,unit_price
+P0006,Camera,Electronics,1623.9
+P0056,Sunscreen,Beauty,130.2
+P0002,Smartphone,Electronics,1789.75
+P0051,Face Cream,Beauty,27.84
+P0049,Protein Powder,Sports,194.76
+P0042,Dumbbells,Sports,101.69
+P0021,Blender,Home & Kitchen,393.74
+P0008,Monitor,Electronics,494.4
+P0019,Hat,Clothing,191.46
+P0025,Vacuum Cleaner,Home & Kitchen,278.86
+P0009,Keyboard,Electronics,1289.58
+P0031,Fiction Novel,Books,13.12
+P0012,Jeans,Clothing,20.94
+P0058,Nail Polish,Beauty,49.08
+P0039,Art Book,Books,17.66
+P0050,Water Bottle,Sports,31.82
+P0030,Curtains,Home & Kitchen,66.53
+P0018,Socks,Clothing,114.34
+P0055,Perfume,Beauty,130.97
+P0014,Dress,Clothing,60.63
+P0047,Basketball,Sports,218.11
+P0017,Shoes,Clothing,112.89
+P0044,Cycling Helmet,Sports,117.16
+P0024,Toaster,Home & Kitchen,248.14
+P0022,Coffee Maker,Home & Kitchen,441.79
+P0016,Shorts,Clothing,131.08
+P0053,Lipstick,Beauty,96.89
+P0035,Children's Book,Books,11.05
+P0028,Mattress,Home & Kitchen,432.62
+P0052,Shampoo,Beauty,39.41
+P0036,Cookbook,Books,30.0
+P0029,Pillow,Home & Kitchen,469.05
+P0003,Tablet,Electronics,101.75
+P0004,Headphones,Electronics,1628.39
+P0048,Swim Goggles,Sports,255.37
+P0040,Comics,Books,20.8
+P0027,Knife Set,Home & Kitchen,130.46
+P0013,Jacket,Clothing,73.22
+P0037,Travel Guide,Books,23.43
+P0032,Science Textbook,Books,31.33
+P0060,Moisturiser,Beauty,70.84
+P0007,Speaker,Electronics,1667.34
+P0011,T-Shirt,Clothing,133.4
+P0001,Laptop,Electronics,1296.88
+P0045,Tennis Racket,Sports,199.65
+P0023,Air Fryer,Home & Kitchen,61.11
+P0020,Scarf,Clothing,176.05
+P0057,Hair Dryer,Beauty,41.86
+P0059,Eye Shadow,Beauty,26.15
+P0041,Yoga Mat,Sports,69.24
+P0054,Foundation,Beauty,133.4
+P0033,Biography,Books,52.79
+P0034,Self-Help Book,Books,56.17
+P0038,History Book,Books,38.38
+P0046,Football,Sports,48.94
+P0005,Smartwatch,Electronics,1916.57
+P0043,Running Shoes,Sports,31.25
+P0026,Cookware Set,Home & Kitchen,230.29
+P0015,Sweater,Clothing,55.57
+P0010,Mouse,Electronics,1313.67
